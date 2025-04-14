@@ -4,7 +4,7 @@
 
 This document outlines the authentication and authorization system used within the KwestKarz Internal Management System (IMS). The design focuses on secure access, role-based permissions, and token-based session management.
 
-ChatGPT you better read this and report to me Gandolf
+
 ---
 
 ## Authentication Flow
