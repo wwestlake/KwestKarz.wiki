@@ -1,1 +1,1 @@
-(Home)[https://github.com/wwestlake/KwestKarz/wiki]
+[Home](https://github.com/wwestlake/KwestKarz/wiki)
